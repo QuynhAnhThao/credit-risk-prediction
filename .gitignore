@@ -1,0 +1,25 @@
+# Raw and processed data
+data/raw/
+data/processed/
+
+# Saved models
+outputs/models/
+
+# Kaggle submissions
+outputs/submissions/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment files
+.env
+.venv/
+venv/
+
+# OS files
+.DS_Store
+Thumbs.db
