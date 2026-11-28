@@ -85,13 +85,13 @@ The interpretation confirms that the model mainly relies on:
 
 ## Key Insights
 
-Model interpretation shows that the strongest drivers of predicted credit risk are repayment history and credit utilisation.
+- Model interpretation shows that the strongest drivers of predicted credit risk are repayment history and credit utilisation.
 
-High revolving utilisation increases predicted risk, while low revolving utilisation reduces predicted risk. Past-due behaviour, including previous late payments and total past-due counts, also increases predicted risk.
+- High revolving utilisation increases predicted risk, while low revolving utilisation reduces predicted risk. Past-due behaviour, including previous late payments and total past-due counts, also increases predicted risk.
 
-Age shows the opposite pattern, where older borrowers tend to have lower predicted risk, while younger borrowers are more associated with higher predicted risk.
+- Age shows the opposite pattern, where older borrowers tend to have lower predicted risk, while younger borrowers are more associated with higher predicted risk.
 
-Overall, the model learns reasonable credit risk patterns and can be used as a screening tool to identify borrowers who may require further review.
+- Overall, the model learns reasonable credit risk patterns and can be used as a screening tool to identify borrowers who may require further review.
 
 ## Repository Structure
 
@@ -147,9 +147,3 @@ pip install -r requirements.txt
 03_model_training.ipynb
 04_model_interpretation.ipynb
 ```
-
-## Notes
-
-The Kaggle test dataset does not contain true target labels, so it is used only to generate prediction probabilities for submission. Model evaluation is performed using the validation set created from the training data.
-
-The model is intended for credit risk screening and interpretation practice. It should not be used as a fully automated lending decision system.
