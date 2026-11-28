@@ -91,8 +91,6 @@ The interpretation confirms that the model mainly relies on:
 
 - Age shows the opposite pattern, where older borrowers tend to have lower predicted risk, while younger borrowers are more associated with higher predicted risk.
 
-- Overall, the model learns reasonable credit risk patterns and can be used as a screening tool to identify borrowers who may require further review.
-
 ## Repository Structure
 
 ```text
